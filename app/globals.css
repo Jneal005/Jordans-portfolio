@@ -1,26 +1,51 @@
 @import "tailwindcss";
 
+/* Lets Tailwind's `dark:` classes follow our data-theme attribute
+   instead of the device setting, so the toggle button controls it. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Light theme colors (the default) */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #f7f5f0;        /* warm paper */
+  --surface: #ffffff;   /* cards */
+  --text: #16181d;      /* near-black ink */
+  --muted: #5b5f68;     /* secondary text */
+  --border: #e2ded5;
+  --accent: #c2410c;    /* burnt orange: readable on light backgrounds */
 }
 
+/* Dark theme colors */
+[data-theme="dark"] {
+  --bg: #0e1116;        /* ink */
+  --surface: #161a21;
+  --text: #eceae4;
+  --muted: #9aa0aa;
+  --border: #262b34;
+  --accent: #f97316;    /* signal orange */
+}
+
+/* Turns the variables above into Tailwind classes like
+   bg-bg, bg-surface, text-text, text-muted, border-border, text-accent */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-space-grotesk);
+  --font-mono: var(--font-jetbrains-mono);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* A clear focus ring for keyboard users on every link and button */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
 }
