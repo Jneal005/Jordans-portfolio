@@ -12,8 +12,7 @@ export default function Home() {
           Software developer · Charlotte, NC
         </p>
         <h1 className="max-w-3xl font-display text-4xl font-bold leading-tight tracking-tight sm:text-6xl">
-          Hi, I&apos;m Jordan. I build web, mobile and game projects
-          <span className="idle-breathe text-accent">.</span>
+          Jordan&apos;s Portfolio<span className="idle-breathe text-accent">.</span>
         </h1>
         <p className="max-w-2xl text-lg text-muted">
           I&apos;m in Per Scholas&apos;s Software Engineering track. Here&apos;s what I&apos;m building right now.
