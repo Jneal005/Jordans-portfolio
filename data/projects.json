@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "n-charge",
+    "name": "N Charge",
+    "pitch": "On-demand mobile EV charging app.",
+    "status": null,
+    "tags": ["Mobile"],
+    "featured": true,
+    "order": 1,
+    "problem": null,
+    "features": [],
+    "stack": ["React Native", "Expo", "Supabase", "Stripe"],
+    "screenshots": [],
+    "learned": null,
+    "links": { "demo": null, "github": null }
+  },
+  {
+    "slug": "bible-search-and-ask",
+    "name": "The Bible: Search and Ask",
+    "pitch": "Scripture-grounded chat plus word search with verse links.",
+    "status": null,
+    "tags": ["Web"],
+    "featured": false,
+    "order": 2,
+    "problem": null,
+    "features": [],
+    "stack": [],
+    "screenshots": [],
+    "learned": null,
+    "links": { "demo": null, "github": null }
+  },
+  {
+    "slug": "galaxt",
+    "name": "Galaxt",
+    "pitch": "An endless space-scrolling experience with planets, galaxies and walkable places.",
+    "status": null,
+    "tags": ["Games"],
+    "featured": false,
+    "order": 3,
+    "problem": null,
+    "features": [],
+    "stack": [],
+    "screenshots": [],
+    "learned": null,
+    "links": { "demo": null, "github": null }
+  }
+]

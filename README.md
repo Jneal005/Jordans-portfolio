@@ -28,10 +28,20 @@ npm run lint    # checks the code for common mistakes
 app/            every folder is a URL (app/about/page.tsx -> /about)
   layout.tsx    wraps every page: fonts, theme setup
   globals.css   colors for light and dark mode
-components/     reusable pieces (ThemeToggle, cards, badges)
+components/     reusable pieces (Header, ThemeToggle, ProjectCard, badges)
+data/           projects.json: all project info
+lib/            projects.ts: reads projects.json for the pages
 public/         images and other static files
 ```
 
 ## How to add a project
 
-Coming in piece 2: every project will live in `data/projects.json`, so adding one means editing one file.
+Every project lives in `data/projects.json`. To add one, copy an existing entry, paste it at the end of the list (mind the comma between entries) and change the fields:
+
+- `slug`: the URL, lowercase-with-dashes (`/projects/my-new-app`)
+- `status`: `"Idea"`, `"In progress"`, `"MVP"`, `"Live"`, or `null`
+- `tags`: any of `"Web"`, `"Mobile"`, `"Automation"`, `"Trading"`, `"Games"`
+- `order`: lower numbers show first
+- `screenshots`: put images in `public/images/projects/` and list them like `{ "src": "/images/projects/n-charge-1.png", "alt": "Booking screen" }`
+
+Anything left as `null` or `[]` shows a dashed **[NEEDS ...]** box on the site.
