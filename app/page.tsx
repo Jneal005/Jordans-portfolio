@@ -10,7 +10,7 @@ export default function Home() {
       </div>
 
       <h1 className="font-display text-5xl font-bold tracking-tight">
-        Jordan&apos;s Portfolio<span className="text-accent">.</span>
+        Jordan&apos;s Portfolio<span className="idle-breathe text-accent">.</span>
       </h1>
 
       <p className="text-lg text-muted">
@@ -18,15 +18,15 @@ export default function Home() {
       </p>
 
       <div className="grid gap-4 sm:grid-cols-3">
-        <div className="rounded-xl border border-border bg-surface p-4">
+        <div className="idle-float rounded-xl border border-border bg-surface p-4">
           <p className="font-display text-xl font-semibold">Space Grotesk</p>
           <p className="text-sm text-muted">Headings</p>
         </div>
-        <div className="rounded-xl border border-border bg-surface p-4">
+        <div className="idle-float idle-delay-1 rounded-xl border border-border bg-surface p-4">
           <p className="text-xl">Inter</p>
           <p className="text-sm text-muted">Body text</p>
         </div>
-        <div className="rounded-xl border border-border bg-surface p-4">
+        <div className="idle-float idle-delay-2 rounded-xl border border-border bg-surface p-4">
           <p className="font-mono text-xl text-accent">JetBrains</p>
           <p className="text-sm text-muted">Tags and badges</p>
         </div>

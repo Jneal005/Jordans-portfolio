@@ -49,3 +49,38 @@ body {
   outline-offset: 3px;
   border-radius: 4px;
 }
+
+/* ---------- Idle animations ----------
+   Small motions that loop on their own while the page sits still.
+   Each element already looks finished without them, so nothing
+   depends on the animation running. */
+
+/* The orange dot after the headline slowly breathes, like a cursor waiting. */
+@keyframes breathe {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%      { opacity: 0.35; transform: scale(0.85); }
+}
+.idle-breathe {
+  display: inline-block;
+  transform-origin: center 80%;
+  animation: breathe 2.4s ease-in-out infinite;
+}
+
+/* Cards drift up and down a few pixels. Use with a delay class to make a wave. */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-6px); }
+}
+.idle-float {
+  animation: float 5s ease-in-out infinite;
+}
+.idle-delay-1 { animation-delay: 0.6s; }
+.idle-delay-2 { animation-delay: 1.2s; }
+
+/* Respect people who ask their device for less motion: everything stays still. */
+@media (prefers-reduced-motion: reduce) {
+  .idle-breathe,
+  .idle-float {
+    animation: none;
+  }
+}
